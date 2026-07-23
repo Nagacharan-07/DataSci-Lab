@@ -574,7 +574,7 @@
     </a>
     <div class="nav-right">
       <div class="nav-status"><span class="dot"></span> Python Ready</div>
-      <a class="nav-link" href="https://github.com/VilashAIPro/CodeAlpha__Iris-flowers1" target="_blank">&#128279; GitHub</a>
+
     </div>
   </nav>
 
@@ -888,10 +888,10 @@
       </div>
       <div class="flex-row" style="justify-content:center;">
         <button class="btn btn-secondary" onclick="goToStep(0)">&#128260; Start Over</button>
-        <a class="btn btn-secondary" href="https://github.com/VilashAIPro/CodeAlpha__Iris-flowers1" target="_blank">&#11088; Star on GitHub</a>
+      
       </div>
       <p style="color:var(--text-3);font-size:0.78rem;margin-top:32px;">
-        Built by <strong style="color:var(--yellow-dk);">Vilash Kumar</strong> &bull; CodeAlpha Data Science Internship (May 2026)
+        Built by <strong style="color:var(--yellow-dk);">E.Naga Charan</strong> &bull; CodeAlpha Data Science Internship (May 2026)
       </p>
     </div>
 
@@ -899,7 +899,7 @@
 
   <!-- Footer -->
   <footer class="app-footer">
-    <span>&copy; 2026 DataSci Lab &mdash; <strong style="color:var(--yellow-dk);">Vilash Kumar</strong> &bull; CodeAlpha Internship</span>
+    <span>&copy; 2026 DataSci Lab &mdash; <strong style="color:var(--yellow-dk);"></strong> &bull; CodeAlpha Internship</span>
     <span style="color:var(--text-3);">Powered by Pyodide &amp; Python WASM</span>
   </footer>
 </div><!-- /app -->
@@ -2166,7 +2166,7 @@ async function generatePDF() {
       setFill('#05050D'); doc.rect(0, 0, W, H, 'F');
       setFill('#0E0E1A'); doc.rect(0, 0, W, 12, 'F');
       setTxt('#404060'); doc.setFontSize(7); doc.setFont('helvetica','normal');
-      doc.text('DataSci Lab \u2014 Iris Analysis Report  |  Vilash Kumar  |  CodeAlpha May 2026', margin, 8);
+      doc.text('DataSci Lab \u2014 Iris Analysis Report  |  E.Naga Charan   |  idthirdeye technology solutions intership- june 2026 Internship', margin, 8);
       doc.text(`Page ${doc.internal.getCurrentPageInfo().pageNumber}`, W - margin, 8, { align: 'right' });
       y = 20;
     }
@@ -2269,7 +2269,7 @@ async function generatePDF() {
     doc.line(margin, 45, W - margin, 45);
 
     const meta = [
-      ['Author',    'Vilash Kumar'],
+      ['Author',    'E.Naga Charan '],
       ['Program',   'CodeAlpha Data Science Internship — May 2026'],
       ['Dataset',   reportData.step1 ? reportData.step1.source : 'Iris Dataset'],
       ['Generated', reportData.generated || new Date().toLocaleString()],
@@ -2440,8 +2440,8 @@ async function generatePDF() {
       smallText('Dataset: ' + reportData.step1.source + ' (' + reportData.step1.rows + ' rows, ' + reportData.step1.cols + ' columns).', '#A0A0C0');
     }
     y += 8;
-    smallText('Built by Vilash Kumar — CodeAlpha Data Science Internship, May 2026', '#6060A0');
-    smallText('GitHub: https://github.com/VilashAIPro/CodeAlpha__Iris-flowers1', '#3A3A70');
+    smallText('Built by E.Naga Charan  — CodeAlpha Data Science Internship, May 2026', '#6060A0');
+    smallText('GitHub: https://github.com/E.Naga CharanAIPro/CodeAlpha__Iris-flowers1', '#3A3A70');
 
     // ── SAVE ─────────────────────────────────────────────────────────
     status.textContent = 'Saving PDF...';
